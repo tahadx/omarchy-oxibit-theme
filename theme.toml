@@ -1,0 +1,48 @@
+# OXIBITE theme
+# Derived from C B R P N K D by OldJobobo (MIT):
+#   https://github.com/OldJobobo/omarchy-c-b-r-p-n-k-d-theme
+# Background and syntax-color inspiration from Narnia by bjarneo (MIT):
+#   https://github.com/bjarneo/omarchy-narnia-theme
+# Full attribution: README.md, CREDITS.md, LICENSE
+
+[theme]
+name = "OXIBITE"
+author = "Taha Sadough"
+description = "OXIBITE — amber-and-sage Omarchy theme derived from OldJobobo's C B R P N K D, with syntax inspiration from bjarneo's Narnia"
+mode = "dark"
+
+[colors]
+# OXIBITE theme palette
+accent = "#f4ba5e"
+selection = "#3d452e"
+muted = "#8b816c"
+
+background = "#1a1611"
+dark_background = "#17140e"
+darker_background = "#100e0a"
+lighter_background = "#2c251b"
+
+foreground = "#e8d9b8"
+dark_foreground = "#9e9378"
+light_foreground = "#c7b89a"
+bright_foreground = "#fff1cd"
+
+red = "#c25247"
+yellow = "#e9c776"
+orange = "#e49c5f"
+green = "#7fa884"
+cyan = "#84bda1"
+blue = "#8cb2c3"
+magenta = "#cd98aa"
+brown = "#b9885b"
+
+bright_red = "#ffa38a"
+bright_yellow = "#ffe49a"
+bright_green = "#91cc6d"
+bright_cyan = "#a5dfba"
+bright_blue = "#b1d4df"
+bright_magenta = "#ecb8c8"
+
+[hyprland]
+active_border = "#f4ba5eff #668768ff 45deg"
+inactive_border = "#5d4e3aff"
